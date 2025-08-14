@@ -1,0 +1,14 @@
+c:\Users\User\mycodes\Tiktoktoe\bin\Debug\net8.0\Tiktoktoe.exe
+c:\Users\User\mycodes\Tiktoktoe\bin\Debug\net8.0\Tiktoktoe.deps.json
+c:\Users\User\mycodes\Tiktoktoe\bin\Debug\net8.0\Tiktoktoe.runtimeconfig.json
+c:\Users\User\mycodes\Tiktoktoe\bin\Debug\net8.0\Tiktoktoe.dll
+c:\Users\User\mycodes\Tiktoktoe\bin\Debug\net8.0\Tiktoktoe.pdb
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.AssemblyInfoInputs.cache
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.AssemblyInfo.cs
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.csproj.CoreCompileInputs.cache
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.dll
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\refint\Tiktoktoe.dll
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.pdb
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\Tiktoktoe.genruntimeconfig.cache
+c:\Users\User\mycodes\Tiktoktoe\obj\Debug\net8.0\ref\Tiktoktoe.dll

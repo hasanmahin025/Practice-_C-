@@ -1,0 +1,14 @@
+c:\Users\User\mycodes\HelloWorldApp\bin\Debug\net8.0\HelloWorldApp.exe
+c:\Users\User\mycodes\HelloWorldApp\bin\Debug\net8.0\HelloWorldApp.deps.json
+c:\Users\User\mycodes\HelloWorldApp\bin\Debug\net8.0\HelloWorldApp.runtimeconfig.json
+c:\Users\User\mycodes\HelloWorldApp\bin\Debug\net8.0\HelloWorldApp.dll
+c:\Users\User\mycodes\HelloWorldApp\bin\Debug\net8.0\HelloWorldApp.pdb
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.AssemblyInfoInputs.cache
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.AssemblyInfo.cs
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.csproj.CoreCompileInputs.cache
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.dll
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\refint\HelloWorldApp.dll
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.pdb
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.genruntimeconfig.cache
+c:\Users\User\mycodes\HelloWorldApp\obj\Debug\net8.0\ref\HelloWorldApp.dll
